@@ -1,0 +1,9 @@
+{
+  "extends": "@irregular-medusa/config/typescript/base",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "lib": ["DOM", "DOM.Iterable", "ES2022"],
+    "outDir": "dist"
+  },
+  "include": ["src"]
+}

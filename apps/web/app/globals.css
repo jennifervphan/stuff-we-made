@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --memphis-pink: #FF6B9D;
+  --memphis-turquoise: #40E0D0;
+  --memphis-yellow: #FFE135;
+  --memphis-lavender: #E6B3FF;
+  --memphis-mint: #98FF98;
+  --memphis-blue: #4169E1;
+  --memphis-black: #1A1A1A;
+  --memphis-cream: #FFF5E6;
+}
+
+html {
+  line-height: 1.5;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+}
+
+html::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+body {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--memphis-cream);
+}
+
+main {
+  flex: 1;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Prose Styles for MDX content */
+.prose {
+  max-width: none;
+}
+
+.prose h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: var(--memphis-black);
+}
+
+.prose h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--memphis-black);
+}
+
+.prose h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  color: var(--memphis-black);
+}
+
+.prose p {
+  margin-bottom: 1.25rem;
+  line-height: 1.8;
+  color: #374151;
+}
+
+.prose ul,
+.prose ol {
+  margin-bottom: 1.25rem;
+  padding-left: 1.5rem;
+}
+
+.prose li {
+  margin-bottom: 0.5rem;
+  line-height: 1.8;
+  color: #374151;
+}
+
+.prose ul li {
+  list-style-type: disc;
+}
+
+.prose ol li {
+  list-style-type: decimal;
+}
+
+.prose a {
+  color: var(--memphis-blue);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.prose a:hover {
+  color: var(--memphis-pink);
+}
+
+.prose code {
+  background: var(--memphis-lavender);
+  padding: 0.2rem 0.5rem;
+  border: 2px solid var(--memphis-black);
+  font-size: 0.875rem;
+}
+
+.prose pre {
+  background: var(--memphis-black);
+  color: var(--memphis-cream);
+  padding: 1.5rem;
+  border: 3px solid var(--memphis-black);
+  overflow-x: auto;
+  margin-bottom: 1.5rem;
+}
+
+.prose pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: inherit;
+}
+
+.prose blockquote {
+  background: var(--memphis-mint);
+  border: 3px solid var(--memphis-black);
+  border-left-width: 6px;
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+  color: var(--memphis-black);
+}
+
+.prose blockquote p {
+  margin-bottom: 0;
+}
+
+.prose img {
+  max-width: 100%;
+  height: auto;
+  border: 3px solid var(--memphis-black);
+  margin: 1.5rem 0;
+}
