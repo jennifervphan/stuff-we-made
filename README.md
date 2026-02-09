@@ -1,4 +1,4 @@
-# Irregular Medusa
+# Stuff We Made
 
 A DIY blog built with Next.js and Turborepo monorepo architecture.
 
